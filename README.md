@@ -1,6 +1,6 @@
 <img src="public/images/readme/ika-logo-tracker.gif" alt="Ikariam Island Tracker" width="100%" />
 
-Unofficial tool to explore and analyze islands across multiple servers in [Ikariam](https://es.ikariam.gameforge.com) - the classic strategy game set in ancient Greece.
+Unofficial tool to explore and analyze islands across multiple servers in [Ikariam](https://es.ikariam.gameforge.com) - the classic strategy game set in ancient Greece. This public repository holds the README and issues. The source code stays private to protect the game accounts used for data collection and to prevent misuse of the scraper.
 
 Visit the live site at **[ikatracker.com](https://ikatracker.com)**.
 
@@ -12,7 +12,7 @@ Visit the live site at **[ikatracker.com](https://ikatracker.com)**.
 
 - **Global island ranking** based on combined score, plus dedicated rankings for sawmills and special mines
 - **Island table** with filters by world, mine type, wonder, free slots, Helios Tower, and more, and a button to open the same filters on the world map
-- **Detailed island view** with stats, interactive world map, and player distribution chart
+- **Detailed island view** with stats, interactive world map and a players card: the 17 slots, players by state, the highest town hall and every city with its owner
 - **Mine level distribution charts** by resource type
 - **Tracked worlds dashboard** with last scrape time, session status and data freshness per server
 - **World bonuses** - The bonuses and maluses of every lobby world, grouped by community, also usable as a filter in the island table
@@ -21,13 +21,14 @@ Visit the live site at **[ikatracker.com](https://ikatracker.com)**.
 
 **Atlas - Search, rankings & maps**
 
-- **Detailed search** - Any player or alliance: stats, cities, members and score breakdown, plus evolution charts: scores, ranking position, states, names and alliances for players; total score, members, joins and leaves for alliances
+- **Detailed search** - Any player, alliance or city, with name suggestions as you type: stats, cities, members and score breakdown, plus evolution charts: scores, ranking position, states, names and alliances for players; total score, members, joins and leaves for alliances; the day each town hall level was reached for cities
 - **Player ranking** and **Alliance ranking** - Cross-server leaderboards
 - **Server ranking** - Atlas of communities and worlds, with a **transfer eligibility checker** (exact gap to the top-50 cutoff in every world), a **ranking by population** and a **population evolution** chart per world
 - **Player comparator** - Pick up to 10 players and see who leads in each score, plus a historical chart (absolute or growth %) tracking their score evolution over time
 - **Recent inactives** and **Recent vacations** - Players inactive or on vacation right now, ranked by time in that state, with total points and alliance
 - **Pillory** - Every player ever banned, ranked by total days banned, with how many separate bans and their current state, an alliance filter and a map view
 - **Interactive world map** per server with player, alliance, state, resource, wonder and level filters, area selection and a list of the matching cities
+- **Heatmap** - How full every island is, averaged across all servers (Ares worlds apart), with community, world, bonus, resource and wonder filters and a list of the fullest islands
 - **Inactivity radar** - Inactive/banned cities within a map area
 - **Pirate radar** - Pirate fortresses in range of any island, and the fortress level needed to reach it
 - **Trade map** - Branch-office trade ranges across the map, plus a ship cost calculator
@@ -41,7 +42,7 @@ Visit the live site at **[ikatracker.com](https://ikatracker.com)**.
 - **Wall destruction** - Simulate siege attacks against a wall round by round, with ammunition and unit rotation
 - **Production calculator** - Sawmill and special-mine output, workers and upgrade times, plus the upgrades in progress on every server
 - **Research calculator** - Research points earned from researches
-- **Unit upgrades** - Accumulated per-level upgrade cost for troops and ships
+- **Unit upgrades** - Upgrade costs for troops, ships and trade ships by workshop level, with gold, crystal and time added up for every chosen upgrade
 - **Wonder regeneration** - Miracle cooldowns from faith and theocracy, plus wonders being upgraded and free wonder slots on every server
 
 **Account**
